@@ -1,0 +1,6 @@
+{
+  "name": "Patitas",
+  "description": "Una aplicación hermosa para adoptar mascotas, chatear y publicar animales con la vibrante identidad naranja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
